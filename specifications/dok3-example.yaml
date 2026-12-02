@@ -207,9 +207,9 @@ paths:
         '200':
           description: example response
           headers:
-           traceparent:
-            schema:
-              type: string
+            traceparent:
+              schema:
+                type: string
           content:
             application/json:
               schema:
