@@ -1,0 +1,16 @@
+parameters:
+  limit:
+    name: Limit
+    in: query
+    description: Maximum number of items to return.
+    required: true
+    schema:
+      type: integer
+schemas:
+  Pet:
+    type: object
+    properties:
+      id:
+        type: integer
+      name:
+        type: string
